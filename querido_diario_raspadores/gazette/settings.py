@@ -30,7 +30,9 @@ MEDIA_ALLOW_REDIRECTS = True
 EXTENSIONS = {
     "spidermon.contrib.scrapy.extensions.Spidermon": 500,
     "gazette.extensions.StatsPersist": 600,
+    "gazette.extensions.ZeroItemsAlertExtension": 700,
 }
+
 SPIDERMON_ENABLED = config("SPIDERMON_ENABLED", default=True, cast=bool)
 SPIDERMON_VALIDATION_SCHEMAS = ["gazette.schema.GAZETTE_SCHEMA"]
 
